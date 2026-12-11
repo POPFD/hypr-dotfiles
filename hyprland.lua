@@ -34,6 +34,18 @@ hl.env("HYPRCURSOR_SIZE", "24")
 hl.env("SSH_AUTH_SOCK", "/run/user/1000/ssh-agent.socket")
 
 
+-------------------
+---- ECOSYSTEM ----
+-------------------
+
+hl.config({
+    ecosystem = {
+        no_update_news  = true, -- Don't pop the "what's new" news after Hyprland updates
+        no_donation_nag = true, -- Don't pop the periodic donation request
+    },
+})
+
+
 ---------------------
 ---- PERMISSIONS ----
 ---------------------
