@@ -53,4 +53,9 @@ pacman_pkgs=(
 echo ":: Installing pacman packages"
 sudo pacman -S --needed --noconfirm "${pacman_pkgs[@]}"
 
+# waybar is started by its systemd user service rather than from autostart.lua.
+# Hyprland (0.57+) starts graphical-session.target, which pulls this in.
+echo ":: Enabling waybar user service"
+systemctl --user enable waybar.service
+
 echo ":: Done"
